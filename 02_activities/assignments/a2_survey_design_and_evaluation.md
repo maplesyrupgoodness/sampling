@@ -14,8 +14,10 @@ Select one of the scenarios below and design a survey to meet the need(s) outlin
 
 ##### Scenarios
 1.	You work in the Human Resources Department at a large tech company. Over the past few months, the company has been experiencing a high turnover rate across many of its departments, specifically within the entry- and lower-level positions. The company wishes to understand why this turnover is happening, and what changes need to occur to improve employee satisfaction.
-2.	You work for a Canadian national political party during a federal election. Throughout the campaign period, your party has seen relatively high approval ratings, but an opposing party is also polling favorably and may still have a chance to win the election. You are one month away from the election and you want to understand what voters want from your party and its leader in order to maintain your lead and eventually win the election.
-3.	You are a student researcher in the sociology department at the University of Toronto. You are working on a research project that concerns the relationship between music taste and age. This involves both comparisons between different people of different ages and comparisons of the same individual at different ages during their lifetime. You wish to understand to what extent age influences music taste, specifically as it relates to perceptions of popular music. Your results will be written into an academic paper that you hope to publish.
+
+2.	Describe your target population, sampling frame, sampling units, and overall sampling strategy
+
+3.	Write a 5-10 question survey to address your chosen scenario below.
 
 ### Part B - Survey Evaluation:
 
@@ -40,30 +42,43 @@ For the **Canadian General Social Survey on Giving, Volunteering, and Participat
 
 ## Part A - Survey Design: 
 
-The number of your chosen topic: `#`
+The number of your chosen topic: `1`
 
 Describe the purpose of your survey:
 ```
-write your answer here...
+The survey's purpose is to identify key factors contributing to turnover among entry- and lower-level employees at our company. The survey will try to identify of such turnover is related to management, culture, compensation, or other factors. The goal of the survey is to identify factors that will inform actionable items for the company to improve turnover rates.
 ```
 
 Describe your target population, sampling frame, sampling units, and observational units:
 ```
-write your answer here...
+The overall sampling strategy is stratified random, whereby within each department, a random sample of employees will be asked to take out the survey. 
+
+The population is all current employees within departments that experience high turnover. 
+
+The sampling frame is the employee directory of all listed employees from a department. 
+
+The sampling units are the individual employees from a directory. 
+
+The observational units are the individual employees. 
+
 ```
 
 Your 5-10 question survey:
 ```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
-7. write your question here... (optional)
-8. write your question here... (optional)
-9. write your question here... (optional)
-10. write your question here... (optional)
+1. On a scale of 1-10, how satisfied are you at your job? (1 being dissatisfied, 10 being satisfied)
+2. Which of the following factors needs improvement in your opinion? 
+A) Compensation 
+B) Work Culture 
+C) Mangement 
+D) Team performance 
+E) Others ______ 
+
+3. On a scale of 1-10, do you think you would be likely to quit? (1 being likely to quit, 10 being unlikely to quit)
+
+4. How do you feel about the current turnover rate for your team? (Open Answer)
+
+5. Do you feel there are certain actionable items that would help improve turnover for your team? (Open Answer)
+
 ```
 
 ## Part B - Survey Evaluation:
@@ -71,7 +86,36 @@ Your 5-10 question survey:
 Identify and describe survey features:
 
 ```
-write your answer here
+1. Sample type is a "sample survey with a cross-sectional design". "The sample is based on a stratified design employing probability sampling". 
+
+2. Sample size: "A field sample of approximatively 50,000 units was used. Among them, about 40,000 invitation letters to the electronic questionnaire were sent to selected households across Canada. A completion of 24,000 questionnaires was expected." 
+
+3. Target population: "The target population for the GSS Giving, volunteering and participating includes all persons 15 years of age and older living in the ten provinces of Canada. It excludes full-time (residing for more than six months) residents of institutions."
+
+4. Sampling frame: "This survey uses a frame that combines landline and cellular telephone numbers from the Census and various administrative sources with Statistics Canada's dwelling frame. Records on the frame are groups of one or several telephone numbers associated with the same address (or single telephone number in the case a link between a telephone number and an address could not be established)." 
+
+5. Survey mode(s): "Data are collected directly from survey respondents either through an electronic questionnaire or through CATI (computer assisted telephone interviewing)." 
+
+6. Timeline: "Data collection for this reference period: 2018-09-04 to 2018-12-28". 
+
+7. Response rate: "The overall response rate is 41.9%." 
+
+8. Weights: The weights used is: WGHT_PER. "This is the basic weighting factor for analysis at the person level, i.e. to calculate estimates of the number of persons (non-institutionalized and aged 15 or over) having one or several given characteristics." 
+
+9. Data processing was performed using SSPE.
+
+10. Cleaning, imputation, etc: "Where donor imputation could not be used, mean imputation among a pool of donors was used. Imputation was carried out in nine steps. The first step consisted of imputing personal income and family income. The next three steps involved imputing the formal volunteering variables in the master file. Steps five and six were imputing the informal volunteering variables in the master file. Finally, the last three steps involved imputing variables in the donation file and the solicitation methods in the master file." 
+
+11. Sources of error: "the results of the survey remain subject to both sampling and non-sampling error." 
+Sampling error: "As the data are based on a sample of persons, they are subject to sampling error. That is, estimates based on a sample will vary from sample to sample, and typically they will be different from the results that would have been obtained from a complete census.". 
+
+Non-sampling error: "Common sources of these errors are imperfect coverage and non-response." 
+
+12. Limitations, known biases, etc. Coupled with the non-response bias, coverage biases include the fact that: only ten provinces were covered; this exluded territories as well as only households with telephones were part of the survey. 
+
+13. Link to documentation and any additional sources used: https://www150.statcan.gc.ca/n1/en/catalogue/45250011; https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=796234
+
+
 ```
 
 ## Rubric
